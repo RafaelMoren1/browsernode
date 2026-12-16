@@ -159,3 +159,13 @@ For more examples see the [examples](examples) folder
 ## Contributing
 
 We love contributions! Feel free to open issues for bugs or feature requests. To contribute to the docs, check out the `/docs` folder.
+
+
+## How to Contribute
+1. Fork this repository
+2. Create a feature branch: `git checkout -b feature/awesome-feature`
+3. Commit your changes with clear messages
+4. Open a PR against the main branch
+5. Respond to review comments
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
